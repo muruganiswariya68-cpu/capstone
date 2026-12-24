@@ -58,3 +58,12 @@ table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 10px; border-bottom: 1px solid #f3e8ee; }
 th { background: #fdf2f8; }
 td.actions { display: flex; gap: 6px; }
+
+footer{
+    text-align:center;
+    width: 100%;
+    padding: 20px 0;
+}
+footer p{
+    margin: 5px 0;
+}

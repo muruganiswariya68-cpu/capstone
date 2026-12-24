@@ -29,3 +29,7 @@ export default function App() {
     </>
   );
 }
+<footer className="footer">
+  <div className="container">Information is shared for awareness.please confirm details with the official source before acting.<div>
+    <p>
+</footer>
